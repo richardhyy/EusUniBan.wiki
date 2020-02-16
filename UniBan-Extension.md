@@ -9,7 +9,7 @@ Heres the steps of making a simple UniBan Extension.
 First of all, create a public class which extends <u>UniBanExtension</u>.
 
 ```java
-public class UniBanExtension extends UniBanExtension {
+public class MyExtension extends UniBanExtension {
     UniBanController controller;
     MyPlugin plugin;
     HttpService httpService;
@@ -57,7 +57,7 @@ And then add the following code to the <u>onEnable()</u> section.
 
 ```java
 if (Bukkit.getPluginManager().getPlugin("UniBan") != null) {
-    new UniBanExtension(this).register();
+    new MyExtension(this).register();
     getLogger().info("UniBan Extension registered.");
 }
 ```
