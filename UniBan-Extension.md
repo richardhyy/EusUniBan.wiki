@@ -27,7 +27,7 @@ public class UniBanExtension extends UniBanExtension {
   
     @Override
     public void onExtensionUnload() {
-        if (httpService.context != null)
+        if (httpService != null && httpService.context != null)
             controller.removeHttpContent(httpService.context);
     }
 
